@@ -76,6 +76,10 @@ Possible estimates include:
 
 ## 💡 Security Recommendations
 
+
+
+
+
 The analyzer provides suggestions to help users improve their passwords.
 
 Examples include:
